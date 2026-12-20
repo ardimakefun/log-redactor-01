@@ -1,5 +1,9 @@
 # Fastest Log Secret Redactor: Mask PII & Keys
 
+![make.fun](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f.svg)
+![rank](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/ardimakefun/log-redactor-01/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/ardimakefun/log-redactor-01/reward.svg)
+
 Entry for the make.fun bounty
 [Fastest Log Secret Redactor: Mask PII & Keys](https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f).
 
